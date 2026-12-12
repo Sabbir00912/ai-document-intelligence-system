@@ -1,0 +1,140 @@
+{
+  "generatedAt": "2026-12-12T05:53:18.919Z",
+  "dataset": "samples/labels.json (synthetic labeled invoices)",
+  "documents": 6,
+  "documentSuccessRate": 1,
+  "documentFailureRate": 0,
+  "fieldAccuracy": 1,
+  "fieldsChecked": 48,
+  "fieldsCorrect": 48,
+  "avgProcessingMs": 700,
+  "corruptFileHandled": true,
+  "perFile": [
+    {
+      "file": "invoice-001.pdf",
+      "ms": 1582,
+      "method": "pdf-text",
+      "fieldResults": {
+        "invoiceNumber": true,
+        "invoiceDate": true,
+        "supplierName": true,
+        "customerName": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "lineItems": {
+        "expected": 2,
+        "actual": 2,
+        "ok": true
+      },
+      "validationIssues": []
+    },
+    {
+      "file": "invoice-002-multipage.pdf",
+      "ms": 34,
+      "method": "pdf-text",
+      "fieldResults": {
+        "invoiceNumber": true,
+        "invoiceDate": true,
+        "supplierName": true,
+        "customerName": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "lineItems": {
+        "expected": 2,
+        "actual": 2,
+        "ok": true
+      },
+      "validationIssues": []
+    },
+    {
+      "file": "invoice-001.png",
+      "ms": 1646,
+      "method": "image-ocr",
+      "fieldResults": {
+        "invoiceNumber": true,
+        "invoiceDate": true,
+        "supplierName": true,
+        "customerName": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "lineItems": {
+        "expected": 2,
+        "actual": 2,
+        "ok": true
+      },
+      "validationIssues": []
+    },
+    {
+      "file": "invoice-002.tiff",
+      "ms": 911,
+      "method": "image-ocr",
+      "fieldResults": {
+        "invoiceNumber": true,
+        "invoiceDate": true,
+        "supplierName": true,
+        "customerName": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "lineItems": {
+        "expected": 2,
+        "actual": 2,
+        "ok": true
+      },
+      "validationIssues": []
+    },
+    {
+      "file": "invoice-004.xlsx",
+      "ms": 23,
+      "method": "spreadsheet",
+      "fieldResults": {
+        "invoiceNumber": true,
+        "invoiceDate": true,
+        "supplierName": true,
+        "customerName": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "lineItems": {
+        "expected": 2,
+        "actual": 2,
+        "ok": true
+      },
+      "validationIssues": []
+    },
+    {
+      "file": "invoice-005.csv",
+      "ms": 4,
+      "method": "spreadsheet",
+      "fieldResults": {
+        "invoiceNumber": true,
+        "invoiceDate": true,
+        "supplierName": true,
+        "customerName": true,
+        "subtotal": true,
+        "tax": true,
+        "total": true,
+        "currency": true
+      },
+      "lineItems": {
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      "validationIssues": []
+    }
+  ]
+}

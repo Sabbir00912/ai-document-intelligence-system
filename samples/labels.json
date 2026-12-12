@@ -1,0 +1,68 @@
+{
+  "invoice-001.pdf": {
+    "invoiceNumber": "INV-2026-001",
+    "invoiceDate": "2026-12-01",
+    "supplierName": "Dhaka Office Supplies Ltd",
+    "customerName": "Care Guide BD",
+    "subtotal": 6000,
+    "tax": 300,
+    "total": 6300,
+    "currency": "BDT",
+    "lineItemCount": 2
+  },
+  "invoice-002-multipage.pdf": {
+    "invoiceNumber": "INV-2026-002",
+    "invoiceDate": "2026-12-05",
+    "supplierName": "Chattogram Medical Store",
+    "customerName": "Cottage Home Care",
+    "subtotal": 6800,
+    "tax": 340,
+    "total": 7140,
+    "currency": "BDT",
+    "lineItemCount": 2
+  },
+  "invoice-001.png": {
+    "invoiceNumber": "INV-2026-001",
+    "invoiceDate": "2026-12-01",
+    "supplierName": "Dhaka Office Supplies Ltd",
+    "customerName": "Care Guide BD",
+    "subtotal": 6000,
+    "tax": 300,
+    "total": 6300,
+    "currency": "BDT",
+    "lineItemCount": 2
+  },
+  "invoice-002.tiff": {
+    "invoiceNumber": "INV-2026-002",
+    "invoiceDate": "2026-12-05",
+    "supplierName": "Chattogram Medical Store",
+    "customerName": "Cottage Home Care",
+    "subtotal": 6800,
+    "tax": 340,
+    "total": 7140,
+    "currency": "BDT",
+    "lineItemCount": 2
+  },
+  "invoice-004.xlsx": {
+    "invoiceNumber": "INV-2026-004",
+    "invoiceDate": "2026-12-08",
+    "supplierName": "Sylhet Pharma Ltd",
+    "customerName": "Care Guide BD",
+    "subtotal": 12000,
+    "tax": 600,
+    "total": 12600,
+    "currency": "BDT",
+    "lineItemCount": 2
+  },
+  "invoice-005.csv": {
+    "invoiceNumber": "INV-2026-005",
+    "invoiceDate": "2026-12-09",
+    "supplierName": "Khulna Traders",
+    "customerName": "Cottage Home Care",
+    "subtotal": 2500,
+    "tax": 125,
+    "total": 2625,
+    "currency": "BDT",
+    "lineItemCount": 0
+  }
+}

@@ -1,0 +1,2 @@
+invoice_number,invoice_date,supplier_name,customer_name,subtotal,tax,total,currency
+INV-2026-005,2026-12-09,Khulna Traders,Cottage Home Care,2500,125,2625,BDT

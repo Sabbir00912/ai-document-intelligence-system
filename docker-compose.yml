@@ -1,0 +1,19 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: care_guide_documents
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgres://postgres:postgres@db:5432/care_guide_documents
+      STORAGE_DIR: /app/storage/uploads
+    ports: ["3000:3000"]
+    volumes: ["uploads:/app/storage"]
+    depends_on: [db]
+    command: sh -c "npm run db:migrate && npm run start"
+volumes: { pgdata: {}, uploads: {} }
